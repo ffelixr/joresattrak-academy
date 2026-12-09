@@ -58,7 +58,7 @@ When JOreSatTrak opens, you see the main workspace containing a menu bar, a tool
 ## 3. Add your first satellite
 
 !!! tip "Try it in JOreSatTrak"
-    1. Open the **Satellite Browser** from the toolbar or the **File** menu.
+    1. Open the **Satellite Browser** from the toolbar or the **Windows** menu (shortcut `Ctrl+B`).
     2. Select a Medium Earth Orbit (MEO) navigation satellite — for example a Global Positioning System (GPS) or Galileo spacecraft — and add it to the scenario.
     3. Press **Play** on the time-control toolbar and watch the satellite move along its ground track.
     4. Check the orbital period: for a circular orbit of semi-major axis $a$ around Earth (gravitational parameter $\mu = 3.986\,004\,418 \times 10^{14}\ \mathrm{m^3\,s^{-2}}$), Kepler's third law gives:

@@ -6,7 +6,7 @@ site_url = "https://ffelixr.github.io/joresattrak-academy/"
 repo_url = "https://github.com/ffelixr/joresattrak-academy"
 repo_name = "ffelixr/joresattrak-academy"
 edit_uri = "edit/main/docs/"
-copyright = "Copyright &copy; 2026 Fernando Félix-Redondo · Content under CC BY 4.0 · Educational use only — <a href=\"about/#disclaimer\">Disclaimer</a>"
+copyright = "Copyright &copy; 2026 Fernando Félix-Redondo · Content under CC BY 4.0 · Educational use only — <a href=\"https://ffelixr.github.io/joresattrak-academy/about/#disclaimer\">Disclaimer</a>"
 
 extra_css = [
     "assets/stylesheets/extra.css",
@@ -70,6 +70,7 @@ toggle.name = "Switch to dark mode"
 abbr = {}
 admonition = {}
 attr_list = {}
+def_list = {}
 footnotes = {}
 md_in_html = {}
 "pymdownx.details" = {}
@@ -89,12 +90,13 @@ icon = "fontawesome/brands/github"
 link = "https://github.com/ffelixr"
 name = "GitHub"
 
-[[project.extra.social]]
-icon = "fontawesome/brands/linkedin"
-link = "https://www.linkedin.com/"
-name = "LinkedIn (update URL in zensical.toml)"
-
-[[project.extra.social]]
-icon = "fontawesome/brands/orcid"
-link = "https://orcid.org/"
-name = "ORCID (update URL in zensical.toml)"
+# TODO: uncomment and add your personal profile URLs when ready
+# [[project.extra.social]]
+# icon = "fontawesome/brands/linkedin"
+# link = "https://www.linkedin.com/in/your-handle"
+# name = "LinkedIn"
+#
+# [[project.extra.social]]
+# icon = "fontawesome/brands/orcid"
+# link = "https://orcid.org/0000-0000-0000-0000"
+# name = "ORCID"

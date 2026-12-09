@@ -49,6 +49,17 @@
   gap: 0.75rem;
 }
 
+.academy-hero .md-button:not(.md-button--primary) {
+  color: #e8eefc;
+  border-color: rgba(232, 238, 252, 0.55);
+}
+
+.academy-hero .md-button:not(.md-button--primary):hover {
+  background: rgba(232, 238, 252, 0.14);
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
 .track-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
