@@ -20,6 +20,16 @@ extra_javascript = [
 nav = [
     { "Home" = "index.md" },
     { "Getting started" = "getting-started/index.md" },
+    { "GNSS & SBAS" = [
+        "gnss-sbas/index.md",
+        { "01 · GNSS fundamentals" = "gnss-sbas/01-gnss-fundamentals/index.md" },
+        { "02 · Constellations and status" = "gnss-sbas/02-constellations-and-status/index.md" },
+        { "03 · Geometry and DOP" = "gnss-sbas/03-geometry-and-dop/index.md" },
+        { "04 · Reference stations" = "gnss-sbas/04-reference-stations/index.md" },
+        { "05 · The ionosphere" = "gnss-sbas/05-ionosphere/index.md" },
+        { "06 · SBAS fundamentals" = "gnss-sbas/06-sbas-fundamentals/index.md" },
+        { "07 · SBAS corrections & integrity" = "gnss-sbas/07-sbas-corrections-and-integrity/index.md" },
+    ]},
     { "Glossary" = "glossary.md" },
     { "References" = "references.md" },
     { "About" = "about.md" },
