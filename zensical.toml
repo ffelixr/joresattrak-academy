@@ -1,0 +1,90 @@
+[project]
+site_name = "JOreSatTrak Academy"
+site_description = "Hands-on tutorials on GNSS, SBAS and space systems using JOreSatTrak."
+site_author = "Fernando Félix-Redondo"
+site_url = "https://ffelixr.github.io/joresattrak-academy/"
+repo_url = "https://github.com/ffelixr/joresattrak-academy"
+repo_name = "ffelixr/joresattrak-academy"
+edit_uri = "edit/main/docs/"
+copyright = "Copyright &copy; 2026 Fernando Félix-Redondo · Content under CC BY 4.0 · Educational use only — <a href=\"about/#disclaimer\">Disclaimer</a>"
+
+extra_css = [
+    "assets/stylesheets/extra.css",
+]
+
+extra_javascript = [
+    "javascripts/mathjax.js",
+    "https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js",
+]
+
+nav = [
+    { "Home" = "index.md" },
+    { "Getting started" = "getting-started/index.md" },
+    { "Glossary" = "glossary.md" },
+    { "References" = "references.md" },
+    { "About" = "about.md" },
+]
+
+[project.theme]
+language = "en"
+logo = "assets/brand/logo.png"
+favicon = "assets/brand/logo.png"
+features = [
+    "content.action.edit",
+    "content.code.copy",
+    "navigation.footer",
+    "navigation.indexes",
+    "navigation.instant",
+    "navigation.path",
+    "navigation.tabs",
+    "navigation.top",
+    "search.highlight",
+    "search.suggest",
+]
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "indigo"
+accent = "cyan"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "indigo"
+accent = "cyan"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark mode"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+footnotes = {}
+md_in_html = {}
+"pymdownx.details" = {}
+"pymdownx.superfences" = {}
+
+[project.markdown_extensions.toc]
+permalink = true
+
+[project.markdown_extensions."pymdownx.tabbed"]
+alternate_style = true
+
+[project.markdown_extensions."pymdownx.arithmatex"]
+generic = true
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/ffelixr"
+name = "GitHub"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/linkedin"
+link = "https://www.linkedin.com/"
+name = "LinkedIn (update URL in zensical.toml)"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/orcid"
+link = "https://orcid.org/"
+name = "ORCID (update URL in zensical.toml)"

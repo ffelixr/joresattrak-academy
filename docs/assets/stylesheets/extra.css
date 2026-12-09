@@ -1,0 +1,124 @@
+/* JOreSatTrak Academy visual styling */
+
+:root {
+  --academy-space-start: #0b1026;
+  --academy-space-mid: #13204a;
+  --academy-space-end: #1d3b6e;
+  --academy-accent: #38bdf8;
+}
+
+.academy-hero {
+  background:
+    radial-gradient(1px 1px at 18% 28%, rgba(255, 255, 255, 0.55), transparent),
+    radial-gradient(1.5px 1.5px at 72% 22%, rgba(255, 255, 255, 0.65), transparent),
+    radial-gradient(1px 1px at 42% 74%, rgba(255, 255, 255, 0.5), transparent),
+    radial-gradient(1px 1px at 86% 62%, rgba(255, 255, 255, 0.45), transparent),
+    linear-gradient(135deg, var(--academy-space-start) 0%, var(--academy-space-mid) 55%, var(--academy-space-end) 100%);
+  color: #e8eefc;
+  border-radius: 0.75rem;
+  padding: 2rem 1.75rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(127, 179, 255, 0.25);
+}
+
+.academy-hero .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #7fb3ff;
+  margin: 0 0 0.5rem 0;
+}
+
+.academy-hero h1 {
+  color: #ffffff;
+  margin: 0 0 0.75rem 0;
+  font-size: 1.85rem;
+  line-height: 1.2;
+}
+
+.academy-hero p {
+  color: #c8d5f0;
+  max-width: 44rem;
+  margin: 0 0 1.25rem 0;
+}
+
+.academy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.track-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 1.75rem 0;
+}
+
+.track-card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.6rem;
+  padding: 1.1rem 1.2rem;
+  background: var(--md-code-bg-color);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.track-card--planned {
+  opacity: 0.78;
+  border-style: dashed;
+}
+
+.track-badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--md-accent-fg-color);
+}
+
+.track-card h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.track-card p {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.author-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 0.6rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  background: var(--md-code-bg-color);
+  margin-top: 1.5rem;
+}
+
+.author-avatar {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 9999px;
+  background: var(--md-primary-fg-color);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.screenshot-placeholder {
+  border: 2px dashed var(--md-default-fg-color--lighter);
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--md-default-fg-color--light);
+  margin: 1rem 0;
+}

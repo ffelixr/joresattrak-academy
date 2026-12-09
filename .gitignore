@@ -1,0 +1,10 @@
+# Local Python virtual environment
+.venv/
+
+# Zensical build output
+site/
+
+# OS & Python artifacts
+.DS_Store
+__pycache__/
+*.pyc
