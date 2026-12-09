@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "JOreSatTrak Academy: Hands-on Tutorials on GNSS, SBAS and Space Systems"
+message: "If you use these tutorials in a course, report or publication, please cite them as below."
+type: software
+authors:
+  - family-names: "Félix-Redondo"
+    given-names: "Fernando"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/ffelixr/joresattrak-academy"
+url: "https://ffelixr.github.io/joresattrak-academy/"
+license: CC-BY-4.0
+keywords:
+  - GNSS
+  - SBAS
+  - EGNOS
+  - WAAS
+  - satellite tracking
+  - JOreSatTrak
+  - education

@@ -1,0 +1,24 @@
+name: Report an erratum
+description: Report a factual, mathematical, screenshot or typographical mistake in a tutorial.
+title: "[Erratum] "
+labels: ["erratum"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Tutorial URL or page path
+      placeholder: "e.g. /gnss-sbas/03-geometry-and-dop/"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description of the issue
+      description: Explain what is incorrect or unclear.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested correction (optional)
+      description: Provide a proposed wording, equation or standard reference if you have one.

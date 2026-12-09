@@ -1,0 +1,19 @@
+name: Request a tutorial or topic
+description: Suggest a new tutorial, exercise or track for JOreSatTrak Academy.
+title: "[Tutorial request] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Proposed topic or track
+      placeholder: "e.g. Sun-synchronous orbits and J2 precession"
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why this topic would be useful
+      description: Describe the target reader and which JOreSatTrak features it would use.
+    validations:
+      required: true
