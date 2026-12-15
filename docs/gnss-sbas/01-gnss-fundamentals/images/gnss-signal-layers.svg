@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" role="img" aria-labelledby="title desc">
+  <title id="title">Three-layer structure of a GNSS signal</title>
+  <desc id="desc">Diagram showing how a slow navigation data stream (50 bit/s), a fast Pseudo-Random Noise ranging code (1.023 Mchip/s), and an L-band RF carrier wave (1575.42 MHz) combine via binary phase-shift keying into the transmitted GNSS signal.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1026"/>
+      <stop offset="100%" stop-color="#142349"/>
+    </linearGradient>
+    <style>
+      .h { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f1f5f9; }
+      .b { font: 600 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .t { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #cbd5e1; }
+      .s { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="820" height="340" rx="12" fill="url(#bg)" stroke="#263a6b"/>
+  <text x="24" y="30" class="h">Anatomy of a GNSS radio signal (GPS L1 C/A example)</text>
+
+  <!-- Row 1: Navigation message -->
+  <g transform="translate(24, 52)">
+    <rect width="772" height="58" rx="8" fill="#111c3a" stroke="#1e3a5f"/>
+    <text x="16" y="24" class="b" fill="#fbbf24">1. Navigation message</text>
+    <text x="16" y="44" class="s">50 bit/s · ephemeris &amp; clock</text>
+    <polyline fill="none" stroke="#fbbf24" stroke-width="2.2"
+      points="240,42 350,42 350,16 555,16 555,42 748,42"/>
+    <text x="295" y="34" text-anchor="middle" class="s">0</text>
+    <text x="452" y="34" text-anchor="middle" class="s">1</text>
+    <text x="650" y="34" text-anchor="middle" class="s">0</text>
+  </g>
+
+  <!-- Row 2: PRN code -->
+  <g transform="translate(24, 122)">
+    <rect width="772" height="58" rx="8" fill="#111c3a" stroke="#1e3a5f"/>
+    <text x="16" y="24" class="b" fill="#34d399">2. PRN ranging code</text>
+    <text x="16" y="44" class="s">1.023 Mchip/s · unique per satellite</text>
+    <polyline fill="none" stroke="#34d399" stroke-width="2"
+      points="240,42 260,42 260,16 285,16 285,42 302,42 302,16 340,16 340,42 365,42 365,16 385,16 385,42 420,42 420,16 445,16 445,42 465,42 465,16 505,16 505,42 528,42 528,16 555,16 555,42 585,42 585,16 610,16 610,42 645,42 645,16 672,16 672,42 710,42 710,16 748,16"/>
+  </g>
+
+  <!-- Row 3: RF Carrier -->
+  <g transform="translate(24, 192)">
+    <rect width="772" height="58" rx="8" fill="#111c3a" stroke="#1e3a5f"/>
+    <text x="16" y="24" class="b" fill="#38bdf8">3. L-band carrier wave</text>
+    <text x="16" y="44" class="s">1575.42 MHz (λ ≈ 19.0 cm)</text>
+    <path fill="none" stroke="#38bdf8" stroke-width="1.8"
+      d="M240,29 q6,-16 12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0"/>
+  </g>
+
+  <!-- Row 4: Modulated transmitted signal -->
+  <g transform="translate(24, 264)">
+    <rect width="772" height="58" rx="8" fill="#10254b" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="16" y="24" class="b" fill="#f8fafc">Transmitted signal (BPSK)</text>
+    <text x="16" y="44" class="s">180° phase flips encode PRN ⊕ data</text>
+    <path fill="none" stroke="#e2e8f0" stroke-width="1.9"
+      d="M240,29 q6,-16 12,0 t12,0 t12,0 t12,0 t12,0
+         M300,29 q6,16 12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0
+         M384,29 q6,-16 12,0 t12,0 t12,0 t12,0 t12,0 t12,0
+         M456,29 q6,16 12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0
+         M552,29 q6,-16 12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0
+         M648,29 q6,16 12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0 t12,0"/>
+    <line x1="300" y1="10" x2="300" y2="48" stroke="#f472b6" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <line x1="384" y1="10" x2="384" y2="48" stroke="#f472b6" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <line x1="456" y1="10" x2="456" y2="48" stroke="#f472b6" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <line x1="552" y1="10" x2="552" y2="48" stroke="#f472b6" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <line x1="648" y1="10" x2="648" y2="48" stroke="#f472b6" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <text x="656" y="20" class="s" fill="#f472b6">180° flip</text>
+  </g>
+</svg>
