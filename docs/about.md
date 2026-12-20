@@ -8,9 +8,9 @@
 
 - **Name:** Fernando Félix-Redondo
 - **GitHub:** [github.com/ffelixr](https://github.com/ffelixr)
-- **LinkedIn:** `[TODO: add your LinkedIn URL]`
-- **ORCID:** `[TODO: add your ORCID iD]`
-- **Biography:** `[TODO: add a short professional biography and background in GNSS / space systems]`
+- **LinkedIn:** [www.linkedin.com/in/fernandofelixredondo](www.linkedin.com/in/fernandofelixredondo)
+- **ORCID:** [0009-0007-9033-2322](https://orcid.org/0009-0007-9033-2322)
+- **Biography:** [I'm a Software and System Engineer working in the Space Operations industry since 2003. In these years, I have actively participated in the development of ground segment systems for several ESA's scientific missions, simulation and mission planning software, and many other tasks related to Space Operations. I'm deeply interested in simulation (DES, system dynamics, agent-based...), optimisation, constraint logic programming, reinforcement learning, and mathematical modelling — particularly in areas like operations research applied to Space mission operations.]
 
 ## Disclaimer {#disclaimer}
 

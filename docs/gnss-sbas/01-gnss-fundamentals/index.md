@@ -7,7 +7,9 @@
 !!! note "Draft under review"
     This tutorial is a complete first draft awaiting review, testing in JOreSatTrak `v0.2`, and screenshot capture before formal publication.
 
-Every Global Navigation Satellite System (GNSS) — whether the United States Global Positioning System (GPS), the European Galileo system, Russia's GLONASS or China's BeiDou — solves the same core engineering problem: enabling a small, passive receiver on Earth to determine its three-dimensional position and precise time anywhere, at any hour, in any weather. This tutorial explains the orbital geometry, radio signals and ranging mathematics behind that capability, and shows you how to observe real GNSS orbits and slant ranges in **JOreSatTrak**.
+Every Global Navigation Satellite System (GNSS) — whether the United States Global Positioning System (GPS), the European Galileo system, Russia's GLONASS or China's BeiDou — solves the same core engineering problem: enabling a small, passive receiver on Earth to determine its three-dimensional position and precise time anywhere, at any hour, in any weather. This tutorial explains the orbital geometry, radio signals and ranging mathematics behind that capability, and shows you how to observe real GNSS orbits and slant ranges[^slant] in **JOreSatTrak**.
+
+[^slant]: Slant range is the distance between the satellite and the receiver, as measured along the line of sight. It is the distance between the satellite and the receiver, as measured along the line of sight.
 
 ## What you will learn
 
@@ -52,7 +54,9 @@ where:
     T_{\text{GPS}} = 2\pi \sqrt{\frac{(2.656 \times 10^7)^3}{3.986\,004\,418 \times 10^{14}}} \approx 43\,078\ \mathrm{s} \approx 11\ \mathrm{h}\ 58\ \mathrm{min}
     $$
 
-    Because Earth rotates through $360^\circ$ in one sidereal day (`23 h 56 min 04 s`), a GPS satellite completes exactly two revolutions per sidereal day. Its ground track therefore repeats over the same geographical points once every sidereal day (about 4 minutes earlier each civil solar day).
+    Because Earth rotates through $360^\circ$ in one sidereal day[^sidereal] (`23 h 56 min 04 s`), a GPS satellite completes exactly two revolutions per sidereal day. Its ground track therefore repeats over the same geographical points once every sidereal day (about 4 minutes earlier each civil solar day).
+
+[^sidereal]: A sidereal day is the time Earth takes to complete one full rotation around its axis, measured relative to distant stars rather than relative to the Sun.
 
 - **Galileo:** nominal semi-major axis $a_{\text{Gal}} = 29\,600\ \mathrm{km} = 2.960 \times 10^7\ \mathrm{m}$ (altitude $\approx 23\,222\ \mathrm{km}$):
 
@@ -148,6 +152,7 @@ The residual term $\varepsilon_i$ is never zero. The table below summarises the 
 ??? note "Going further: how receivers solve the nonlinear pseudorange equations"
     The pseudorange equation is nonlinear in $(x, y, z)$ because of the square root. Starting from an initial guess $(\mathbf{r}_0, \delta t_{r,0})$ — for instance Earth's centre or the previous fix — a receiver linearises the equations using a first-order Taylor expansion (Newton–Raphson iteration). Each iteration updates $(\Delta x, \Delta y, \Delta z, c\,\Delta\delta t_r)$ from the line-of-sight unit vectors to each satellite until the correction drops below millimetres. In **Tutorial 03**, we write out this linearised geometry matrix $\mathbf{H}$ explicitly and show how $(\mathbf{H}^T \mathbf{H})^{-1}$ defines **Dilution of Precision (DOP)**.
 
+    **Dilution of Precision**. It is a dimensionless measure that describes how the geometrical distribution of satellites affects the accuracy of a position solution.
 ---
 
 ## 2. See it in JOreSatTrak
@@ -166,14 +171,16 @@ The residual term $\varepsilon_i$ is never zero. The table below summarises the 
         - `Inclination (i) [deg]`
     6. Observe both ground tracks in the **2D View** and their orbital planes in the **3D View** (**Windows ▸ New 3D Window (Internal)**). Notice how the higher Galileo orbit produces a slightly wider footprint and a slower ground-track sweep.
 
-<div class="screenshot-placeholder">
-[SCREENSHOT PLACEHOLDER: JOreSatTrak 2D View and Object List showing one GPS satellite and one Galileo satellite with their ground tracks and Semimajor axis (a) [m] property windows]
-</div>
+
+<figure markdown="span">
+    ![JOreSatTrak 2D View and Object List showing one GPS and one Galileo satellite](images/jos_tutorial01_image1.png) 
+    <figcaption>Comparing a GPS and a Galileo satellite ground track and orbital plane in JOreSatTrak.</figcaption>
+</figure>
 
 ### Lab B — Measuring live slant range and signal travel time
 
 !!! tip "Try it in JOreSatTrak"
-    1. Open **Windows ▸ Ground Station Browser** and add a ground station near you (for example **Madrid** or another city in the list).
+    1. Open **Windows ▸ Ground Station Browser** (`Ctrl+G`) and add a ground station near you (for example **Madrid** or another city in the list).
     2. Return to **Windows ▸ Satellite Browser** (`Ctrl+B`) and add 5 or 6 satellites from **`GPS Operational`** spread across different orbital planes.
     3. Open **Utilities ▸ Tracking Tool**.
     4. Select your ground station in **Ground Station:** and one of the GPS satellites in **Satellite:**.
@@ -181,9 +188,10 @@ The residual term $\varepsilon_i$ is never zero. The table below summarises the 
     6. If `Elevation [deg]` is negative, the satellite is currently below your local horizon. Use the **Pass Predictions:** panel (`Time Span [Days]`, `Calculate`, then select a pass and click **Go to Pass**) or step through your other GPS satellites until you find one with a positive elevation.
     7. Divide `Range [m]` by $c = 299\,792\,458\ \mathrm{m\,s^{-1}}$ to obtain the one-way signal travel time in milliseconds.
 
-<div class="screenshot-placeholder">
-[SCREENSHOT PLACEHOLDER: Utilities ▸ Tracking Tool showing Ground Station, Satellite, Azimuth [deg], Elevation [deg], Range [m] and Pass Predictions]
-</div>
+<figure markdown="span">
+    ![JOreSatTrak Tracking Tool showing Ground Station, Satellite, Azimuth [deg], Elevation [deg] and Range [m]](images/jos_tutorial01_image2.png) 
+    <figcaption>Measuring live slant range and signal travel time in JOreSatTrak.</figcaption>
+</figure>
 
 ---
 
