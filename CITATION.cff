@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Félix-Redondo"
     given-names: "Fernando"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
+    orcid: "https://orcid.org/0009-0007-9033-2322"
 repository-code: "https://github.com/ffelixr/joresattrak-academy"
 url: "https://ffelixr.github.io/joresattrak-academy/"
 license: CC-BY-4.0
