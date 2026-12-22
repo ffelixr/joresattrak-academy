@@ -36,12 +36,18 @@
 - Orbital mechanics and perturbations
 - Constellation design
 
-## Maintaining this site
-
-See [MAINTAINING.md](MAINTAINING.md) for instructions on running Zensical locally, enabling GitHub Pages, adding tutorials or tracks, and keeping JOreSatTrak's **Help ▸ Tutorials** menu in sync.
-
 ## Licences and citation
 
 - **Tutorial text, diagrams and screenshots:** [CC BY 4.0](LICENSE)
 - **Code snippets, scripts and configuration:** [Apache License 2.0](LICENSE-CODE)
 - **Citation:** See [CITATION.cff](CITATION.cff) or click **Cite this repository** on GitHub.
+
+## Desktop Calculator tools
+
+Do you have an HP 50g calculator and want to use it for GNSS or Space systems and follow these tutorials? Visit the [JOreSatTrak Calculator tools](https://ffelixr.github.io/joresattrak-calculator/) for more information.
+
+## Support this project
+
+These lessons are free and open source. If you find them useful and want to support this project, you can do it via PayPal:
+
+[Donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=5C7PTF7QFEF82)
